@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
-  return {
+  return {'/Pharmacy-Technician-Training-Academy---site/',
     plugins: [
       react(),
       tailwindcss(),
